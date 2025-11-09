@@ -1,0 +1,64 @@
+[
+  {
+    "en": "abide",
+    "past": ["abode", "abided"],
+    "participle": ["abode", "abided"],
+    "es": ["Habitar"],
+    "note": ""
+  },
+  {
+    "en": "awake",
+    "past": ["awoke"],
+    "participle": ["awaked"],
+    "es": ["Despertar"],
+    "note": "En sentido figurado"
+  },
+
+  {
+    "en": "bend",
+    "past": ["bent"],
+    "participle": ["bent"],
+    "es": ["Doblar", "Torcer", "Enchuecar"],
+    "note": ""
+  },
+
+  {
+    "en": "beseech",
+    "past": ["besought", "beseeched"],
+    "participle": ["besought", "beseeched"],
+    "es": ["Rogar", "Suplicar"],
+    "note": ""
+  },
+
+  {
+    "en": "bid",
+    "past": ["bade", "bid"],
+    "participle": ["bidden", "bid"],
+    "es": ["Ofrecer"],
+    "note": "En términos generales"
+  },
+
+  {
+    "en": "burn",
+    "past": ["burned", "burnt"],
+    "participle": ["burned", "burnt"],
+    "es": ["Quemar"],
+    "note": ""
+  },
+
+  {
+    "en": "burst",
+    "past": ["burst"],
+    "participle": ["burst"],
+    "es": ["Estallar"],
+    "note": ""
+  },
+
+  {
+    "en": "cast",
+    "past": ["cast"],
+    "participle": ["cast"],
+    "es": ["Echar"],
+    "note": "En términos generales"
+  }
+]

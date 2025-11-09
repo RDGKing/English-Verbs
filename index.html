@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica de Verbos Inglés - Español</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Práctica de Verbos</h1>
+
+        <section class="mode-selector">
+            <label for="modeSelect">Selecciona el modo:</label>
+            <select id="modeSelect">
+                <option value="en">Inglés → Español</option>
+                <option value="es">Español → Inglés</option>
+            </select>
+            <button id="startBtn">Comenzar</button>
+        </section>
+
+        <section class="card" id="quizCard" style="display:none;">
+            <div id="question" class="question"></div>
+
+            <div class="input-group" id="infGroup" style="display:none;">
+                <label>Infinitivo:</label>
+                <input type="text" id="infinitive" autocomplete="off" placeholder="Escribe el infinitivo...">
+            </div>
+
+            <div class="input-group">
+                <label>Pasado:</label>
+                <input type="text" id="past" autocomplete="off" placeholder="Escribe el pasado...">
+            </div>
+
+            <div class="input-group">
+                <label>Participio:</label>
+                <input type="text" id="participle" autocomplete="off" placeholder="Escribe el participio...">
+            </div>
+
+            <div class="input-group">
+                <label id="translationLabel">Traducción:</label>
+                <input type="text" id="translation" autocomplete="off" placeholder="Escribe el significado...">
+            </div>
+
+            <div class="buttons">
+                <button id="checkBtn" class="primary">Verificar</button>
+                <button id="showBtn" class="secondary">Mostrar respuesta</button>
+                <button id="dictionaryBtn" class="secondary">Buscar en diccionario</button>
+                <button id="phraseBtn" class="secondary">Buscar en PlayPhrase</button>
+                <button id="nextBtn" class="secondary">Siguiente</button>
+            </div>
+
+            <div id="result" class="result"></div>
+            <div id="correctAnswer" class="answer"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
